@@ -16,6 +16,7 @@ immediately.
 Use OpenAI's latest GPT Sol model (via `delegate_task` with `role: "review"` in
 T3 Code, or a native Sol subagent outside T3), unless the user names another
 model. One reviewer at a time; it must not start subagents.
+Run it at high reasoning effort.
 
 ## Budget
 
